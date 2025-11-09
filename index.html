@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tiny Neural Network Lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+<h1>Tiny Neural Network Lab</h1>
+
+<div id="controls">
+Input 1: <span id="inVal0">0.5</span>
+<input type="range" id="inSlider0" min="0" max="1" step="0.01" value="0.5"><br>
+Input 2: <span id="inVal1">0.5</span>
+<input type="range" id="inSlider1" min="0" max="1" step="0.01" value="0.5"><br>
+Input 3: <span id="inVal2">0.5</span>
+<input type="range" id="inSlider2" min="0" max="1" step="0.01" value="0.5"><br>
+Target: <span id="tVal">0.8</span>
+<input type="range" id="tSlider" min="0" max="1" step="0.01" value="0.8"><br>
+<button id="trainBtn">Train 1 Step</button>
+<button id="playBtn">Play / Pause Auto Train</button>
+<button id="iterBtn">Show Iterations</button>
+</div>
+
+<div id="network">
+<svg id="connections"></svg>
+<div class="neuron" id="input0"></div>
+<div class="neuron" id="input1"></div>
+<div class="neuron" id="input2"></div>
+<div class="neuron" id="h0"></div>
+<div class="neuron" id="h1"></div>
+<div class="neuron" id="h2"></div>
+<div class="neuron" id="outputN"></div>
+</div>
+
+<canvas id="errorGraph" width="900" height="250"></canvas>
+<div id="iterations"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
